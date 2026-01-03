@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Labubu Team | The Monsters</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --labubu-pink: #FFD1DC;
+            --labubu-orange: #FF8C42;
+            --labubu-green: #B0E0E6;
+            --labubu-dark: #333;
+        }
+
+        body {
+            background-color: #fffaf0;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        .banner-about {
+            background: linear-gradient(rgba(255,209,220,0.9), rgba(255,209,220,0.9)), url('https://via.placeholder.com/1200x400');
+            padding: 60px 0;
+            text-align: center;
+            border-bottom: 5px solid var(--labubu-orange);
+        }
+
+        .team-section {
+            padding: 50px 0;
+        }
+
+        .character-card {
+            border: none;
+            border-radius: 20px;
+            transition: 0.3s;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            height: 100%;
+        }
+
+        .character-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .img-container {
+            background-color: var(--labubu-green);
+            border-radius: 20px 20px 0 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .img-container img {
+            width: 150px;
+            height: 150px;
+            object-fit: contain;
+        }
+
+        .footer {
+            background-color: var(--labubu-dark);
+            color: white;
+            padding: 25px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="banner-about">
+        <h1 class="fw-bold display-5">Mengenal Labubu Team</h1>
+        <p class="lead">Kisah di balik monster-monster kecil "The Monsters"</p>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#" style="color: var(--labubu-orange);">LABUBU.ID</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="form.html">Registration</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-bold" href="about.html">About Team</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container team-section">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Anggota "The Monsters"</h2>
+            <p class="text-muted">Karakter ikonik buatan Kasing Lung yang mendunia.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="character-card text-center">
+                    <div class="img-container">
+                        <img src="labubu8.jpg" alt="Labubu">
+                    </div>
+                    <div class="card-body p-4">
+                        <h4 class="fw-bold" style="color: var(--labubu-orange);">LABUBU</h4>
+                        <p class="small text-secondary">Peri dengan telinga panjang dan 9 gigi runcing. Meskipun terlihat seperti monster, ia sangat baik hati dan selalu ingin membantu.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="character-card text-center">
+                    <div class="img-container" style="background-color: #FFFACD;">
+                        <img src="labubu6.jpg" alt="Zimomo">
+                    </div>
+                    <div class="card-body p-4">
+                        <h4 class="fw-bold" style="color: var(--labubu-orange);">ZIMOMO</h4>
+                        <p class="small text-secondary">Pemimpin dari The Monsters. Ia memiliki ekor dan fisik yang lebih besar dari Labubu, melambangkan kekuatan dan perlindungan.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="character-card text-center">
+                    <div class="img-container" style="background-color: #E6E6FA;">
+                        <img src="labubu7.jpg" alt="Tycoco">
+                    </div>
+                    <div class="card-body p-4">
+                        <h4 class="fw-bold" style="color: var(--labubu-orange);">TYCOCO</h4>
+                        <p class="small text-secondary">Monster berbentuk tengkorak yang merupakan kekasih Labubu. Ia sangat pendiam dan selalu menemani petualangan tim.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5">
+            <div class="col-12 bg-white p-5 rounded-4 shadow-sm border-start border-5 border-warning">
+                <h3 class="fw-bold">Sejarah Singkat</h3>
+                <p><strong>The Monsters</strong> diciptakan oleh Kasing Lung pada tahun 2015. Terinspirasi dari mitologi Nordik dan peri hutan, karakter-karakter ini mencerminkan sisi liar namun manis dari imajinasi masa kecil. Kini, Labubu Team menjadi ikon global dalam industri art toy melalui kolaborasi dengan Pop Mart.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer text-center">
+        <div class="container">
+            <p class="mb-1">CopyRight &copy; 2026 - Melani Indriyani - 251011700794 - SIFP01</p>
+            <p class="small opacity-50">Tugas UAS Pemrograman Web I - Universitas Pamulang</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
